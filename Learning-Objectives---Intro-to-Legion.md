@@ -5,8 +5,8 @@
 * Why would you want to use one?
 
 ## Objectives
-* 
-*
+* thing1
+* thing2
 
 # Lession 2:
 
@@ -19,6 +19,7 @@
 
 ## Objectives
 * Copy compressed data on to Legion from your local machine using login05.
+* Decompress the data into its final location.
 * Explain the different quotas and how flexible they are.
 * Explain the read/write accessibility to the different areas.
 * Explain the backup policy of the areas.
