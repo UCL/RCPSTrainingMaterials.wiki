@@ -1,0 +1,26 @@
+# Lession 1: Intro
+
+## Questions
+* What is a cluster? How does it differ from your own workstation?
+* Why would you want to use one?
+
+## Objectives
+* 
+*
+
+# Lession 2:
+
+# Lession 3: Data management on Legion
+* How do you copy your data on to Legion?
+* If you are copying a large quantity of data, how would you do this more effectively?
+* What are the differences between home and Scratch?
+* Where is $TMPDIR and what is it for?
+* How do you retrieve data from $TMPDIR?
+
+## Objectives
+* Copy compressed data on to Legion from your local machine using login05.
+* Explain the different quotas and how flexible they are.
+* Explain the read/write accessibility to the different areas.
+* Explain the backup policy of the areas.
+* Explain the performance differences.
+* Explain why you would want to write to $TMPDIR.
