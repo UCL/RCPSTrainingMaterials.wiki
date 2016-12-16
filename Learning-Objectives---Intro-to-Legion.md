@@ -38,6 +38,7 @@
 * Explain the backup policy of the areas.
 * Explain the performance differences.
 * Explain why you would want to write to $TMPDIR.
+
 _Note: need some data management in practice once we are submitting jobscripts - rearrange $TMPDIR to there?_
 
 # Lesson 4: Using software on Legion
