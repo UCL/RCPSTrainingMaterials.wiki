@@ -58,8 +58,22 @@ _Note: need some data management in practice once we are submitting jobscripts -
 * Put a module load command in your .bashrc and start a new shell.
 * Start an X11 server on your local machine and run nedit on Legion.
 
-# Lesson 5:
+# Lesson 5: Jobs on Legion
 
 ## Questions
+* Why do we have a scheduler and separate compute nodes?
+* How do you submit a job to the compute nodes?
+* What resources can you request?
+* What happens if you don't request a resource explicitly?
+* Why must your job have a working directory in Scratch?
+* How much memory is a job requesting 12 cores and mem=1G actually asking for?
+* How do you request a job that needs an MPI environment?
+* What are some different types of node that Legion contains?
+* How and when would you need to control what type of node your job runs on?
 
 ## Objectives
+* Explain that resources have to be assigned fairly to users.
+* Write and submit a simple jobscript that leaves some resources as default values.
+* Write and submit a jobscript that specifies all resources appropriately.
+* Explain the differences in hardware/intended use for some of Legion's nodes.
+* Write and submit a jobscript that needs to run on a specific type of node. _High memory or AVX?_
