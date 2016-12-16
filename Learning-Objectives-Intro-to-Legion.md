@@ -5,8 +5,8 @@
 * Why would you want to use one?
 
 ## Objectives
-* thing1
-* thing2
+* Summarise the basic building blocks of a cluster (servers, storage, network(s))
+* Identify some cases when work is or is not suitable for running on a cluster?
 
 # Lession 2: Processors and processes
 
@@ -41,8 +41,8 @@
 * How do you copy your data on to Legion?
 * If you are copying a large quantity of data, how would you do this more effectively?
 * What are the differences between home and Scratch?
-* Where is $TMPDIR and what is it for?
-* How do you retrieve data from $TMPDIR?
+* Where is `$TMPDIR` and what is it for?
+* How do you retrieve data from `$TMPDIR`?
 
 ## Objectives
 * Create a text file inside a directory tree on Legion. _(or should this be left to the shell course?)_
@@ -50,6 +50,7 @@
 * Decompress the data into its final location.
 * Explain the different quotas and how flexible they are.
 * Explain the read/write accessibility to the different areas.
+* Understand that `~/Scratch` is a shortcut to `/scratch/scratch/$USER`.
 * Explain the backup policy of the areas.
 * Explain the performance differences.
 * Explain why you would want to write to $TMPDIR.
@@ -70,8 +71,8 @@ _Note: need some data management in practice once we are submitting jobscripts -
 * Use module list to see the default modules.
 * Use module avail to see all the modules.
 * Load a module that has prerequisites and requires changes to the default modules.
-* Put a module load command in your .bashrc and start a new shell.
-* Start an X11 server on your local machine and run nedit on Legion.
+* Put a module load command in your `.bashrc` and start a new shell.
+* Start an X11 server on your local machine and run `nedit` on Legion.
 
 # Lesson 5: Jobs on Legion
 
@@ -82,24 +83,24 @@ _Note: need some data management in practice once we are submitting jobscripts -
 * What happens if you don't request a resource explicitly?
 * What is wallclock time? What happens if your job runs out?
 * Why must your job have a working directory in Scratch?
-* How much memory is a job requesting 12 cores and mem=1G actually asking for?
+* How much memory is a job requesting 12 cores and `mem=1G` actually asking for?
 * How do you request a job that needs an MPI environment?
 * What are some different types of node that Legion contains?
 * How and when might you need to control what type of node your job runs on?
 * How can you check on the status of your job?
-* What does qw, r, Rq, Rr and Eqw mean?
-* How can you tell why a job is in Eqw state?
+* What does `qw`, `r`, `Rq`, `Rr` and `Eqw` mean?
+* How can you tell why a job is in `Eqw` state?
 * How do you delete a job?
 * How can you check on past jobs?
 
 ## Objectives
 * Explain that resources have to be assigned fairly to users.
 * Write and submit a simple jobscript that leaves some resources as default values.
-* Use qstat after submitting a job.
+* Use `qstat` after submitting a job.
 * Write and submit a jobscript that specifies all resources appropriately.
 * Explain the differences in hardware/intended use for some of Legion's nodes.
 * Explain why you might want to run on a specific node, and why this is usually unnecessary.
-* Explain what common qstat statuses mean.
-* Submit a given faulty jobscript and use qexplain to find out what was wrong. 
-* Use qdel to delete a job.
-* Use jobhist after a job has ended.
+* Explain what common `qstat` statuses mean.
+* Submit a given faulty jobscript and use `qexplain` to find out what was wrong. 
+* Use `qdel` to delete a job.
+* Use `jobhist` after a job has ended.
