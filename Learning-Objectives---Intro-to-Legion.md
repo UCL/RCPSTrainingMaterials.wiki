@@ -16,7 +16,7 @@
 * What is a serial program?
 * What is a threaded program and how does it communicate between threads?
 * What is an MPI program and how does it communicate between processes?
-* How does the computer architecture affect the sizes and types of programs you can run on it?
+* How does the design of the computer affect the sizes and types of programs you can run on it?
 
 ## Objectives
 * Explain the differences between serial, threaded and MPI programs and whether they can run across nodes.
