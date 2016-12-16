@@ -25,3 +25,18 @@
 * Explain the backup policy of the areas.
 * Explain the performance differences.
 * Explain why you would want to write to $TMPDIR.
+
+# Lesson 4: Using software on Legion
+* How are software packages managed on Legion?
+* What software is available by default?
+* How do you find out all the software which is available?
+* How do you load and run a software package?
+* How do you make a piece of software always be available to you?
+* How do you use a program with a graphical user interface?
+
+## Objectives
+* Use module list to see the default modules.
+* Use module avail to see all the modules.
+* Load a module that has prerequisites and requires changes to the default modules.
+* Put a module load command in your .bashrc and start a new shell.
+* 
