@@ -91,4 +91,4 @@ _Note: need some data management in practice once we are submitting jobscripts -
 * Write and submit a simple jobscript that leaves some resources as default values.
 * Write and submit a jobscript that specifies all resources appropriately.
 * Explain the differences in hardware/intended use for some of Legion's nodes.
-* Write and submit a jobscript that needs to run on a specific type of node. _High memory or AVX?_
+* Explain why you might want to run on a specific node, and why this is usually unnecessary.
