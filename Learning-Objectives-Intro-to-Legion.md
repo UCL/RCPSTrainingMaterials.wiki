@@ -8,7 +8,7 @@
 * Summarise the basic building blocks of a cluster (servers, storage, network(s))
 * Identify some cases when work is or is not suitable for running on a cluster?
 
-# Lession 2: Processors and processes
+# Lesson 2: Processors and processes
 
 ## Questions
 * What do we mean by a core and a node?
