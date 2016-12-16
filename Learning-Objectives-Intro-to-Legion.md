@@ -53,7 +53,7 @@
 * Understand that `~/Scratch` is a shortcut to `/scratch/scratch/$USER`.
 * Explain the backup policy of the areas.
 * Explain the performance differences.
-* Explain why you would want to write to $TMPDIR.
+* Explain why you would want to write to `$TMPDIR`.
 
 _Note: need some data management in practice once we are submitting jobscripts - rearrange $TMPDIR section to there?_
 
@@ -96,7 +96,7 @@ _Note: need some data management in practice once we are submitting jobscripts -
 ## Objectives
 * Explain that resources have to be assigned fairly to users.
 * Write and submit a simple jobscript that leaves some resources as default values.
-* Use `qstat` after submitting a job.
+* Use `qstat` after submitting a job and `qstat -j` to see what resources you ended up requesting.
 * Write and submit a jobscript that specifies all resources appropriately.
 * Explain the differences in hardware/intended use for some of Legion's nodes.
 * Explain why you might want to run on a specific node, and why this is usually unnecessary.
