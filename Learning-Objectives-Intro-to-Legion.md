@@ -69,7 +69,7 @@ _Note: need some data management in practice once we are submitting jobscripts -
 * How much memory is a job requesting 12 cores and mem=1G actually asking for?
 * How do you request a job that needs an MPI environment?
 * What are some different types of node that Legion contains?
-* How and when would you need to control what type of node your job runs on?
+* How and when might you need to control what type of node your job runs on?
 
 ## Objectives
 * Explain that resources have to be assigned fairly to users.
