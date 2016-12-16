@@ -89,6 +89,7 @@ _Note: need some data management in practice once we are submitting jobscripts -
 * How can you check on the status of your job?
 * What does qw, r, Rq, Rr and Eqw mean?
 * How can you tell why a job is in Eqw state?
+* How do you delete a job?
 * How can you check on past jobs?
 
 ## Objectives
@@ -100,4 +101,5 @@ _Note: need some data management in practice once we are submitting jobscripts -
 * Explain why you might want to run on a specific node, and why this is usually unnecessary.
 * Explain what common qstat statuses mean.
 * Submit a given faulty jobscript and use qexplain to find out what was wrong. 
+* Use qdel to delete a job.
 * Use jobhist after a job has ended.
