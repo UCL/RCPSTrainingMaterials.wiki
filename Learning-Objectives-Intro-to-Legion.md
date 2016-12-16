@@ -21,9 +21,23 @@
 ## Objectives
 * Explain the differences between serial, threaded and MPI programs and whether they can run across nodes.
 
+# Lesson 3: Legion
+
+## Questions
+* How do you access Legion from inside and outside UCL?
+* How many login nodes does Legion have?
+* Why does Legion have multiple login nodes?
+* How would you log in to a specific login node and why would you want to?
+
+## Objectives
+* Log in to Legion, either from UCL or from home.
+* Log in to a specific node.
+* Reattach a screen or tmux session?
+
 # Lession 3: Data management on Legion
 
 ## Questions
+* How would you create a file and a directory tree on a Unix system?
 * How do you copy your data on to Legion?
 * If you are copying a large quantity of data, how would you do this more effectively?
 * What are the differences between home and Scratch?
@@ -31,6 +45,7 @@
 * How do you retrieve data from $TMPDIR?
 
 ## Objectives
+* Create a text file inside a directory tree on Legion. _(or should this be left to the shell course?)_
 * Copy compressed data on to Legion from your local machine using login05.
 * Decompress the data into its final location.
 * Explain the different quotas and how flexible they are.
@@ -39,7 +54,7 @@
 * Explain the performance differences.
 * Explain why you would want to write to $TMPDIR.
 
-_Note: need some data management in practice once we are submitting jobscripts - rearrange $TMPDIR to there?_
+_Note: need some data management in practice once we are submitting jobscripts - rearrange $TMPDIR section to there?_
 
 # Lesson 4: Using software on Legion
 
