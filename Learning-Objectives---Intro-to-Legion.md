@@ -8,9 +8,22 @@
 * thing1
 * thing2
 
-# Lession 2:
+# Lession 2: Processors and processes
+
+## Questions
+* What do we mean by a core and a node?
+* Why would we want to use multiple cores at once?
+* What is a serial program?
+* What is a threaded program and how does it communicate between threads?
+* What is an MPI program and how does it communicate between processes?
+* How does the computer architecture affect the sizes and types of programs you can run on it?
+
+## Objectives
+* Explain the differences between serial, threaded and MPI programs and whether they can run across nodes.
 
 # Lession 3: Data management on Legion
+
+## Questions
 * How do you copy your data on to Legion?
 * If you are copying a large quantity of data, how would you do this more effectively?
 * What are the differences between home and Scratch?
@@ -25,8 +38,11 @@
 * Explain the backup policy of the areas.
 * Explain the performance differences.
 * Explain why you would want to write to $TMPDIR.
+_Note: need some data management in practice once we are submitting jobscripts - rearrange $TMPDIR to there?_
 
 # Lesson 4: Using software on Legion
+
+## Questions
 * How are software packages managed on Legion?
 * What software is available by default?
 * How do you find out all the software which is available?
@@ -40,3 +56,9 @@
 * Load a module that has prerequisites and requires changes to the default modules.
 * Put a module load command in your .bashrc and start a new shell.
 * Start an X11 server on your local machine and run nedit on Legion.
+
+# Lesson 5:
+
+## Questions
+
+## Objectives
