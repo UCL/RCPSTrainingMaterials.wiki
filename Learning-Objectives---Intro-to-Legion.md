@@ -39,4 +39,4 @@
 * Use module avail to see all the modules.
 * Load a module that has prerequisites and requires changes to the default modules.
 * Put a module load command in your .bashrc and start a new shell.
-* 
+* Start an X11 server on your local machine and run nedit on Legion.
