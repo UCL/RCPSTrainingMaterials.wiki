@@ -1,12 +1,15 @@
-# Lession 1: 
+# Lesson 1: Introduction
 
 ## Questions
-* 
-* 
+* What is Python?
+* Why learning Python?
+* What's the Jupyter notebooks?
+* How do we use Jupyter notebooks?
 
 ## Objectives
-* 
-* 
+* Recognise when using a notebook is useful.
+* Use a notebook either by clicking or keyboard shortcuts.
+* Generate different formatted text and code blocks.
 
 # Lesson 2:
 
