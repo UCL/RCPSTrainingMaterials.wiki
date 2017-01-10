@@ -23,15 +23,19 @@
 ## Objectives
 * Identifying the elements of a program
 
-# Lesson 3:
+# Lesson 3: Variables
 
 ## Questions
-*
-*
+* What's a variable?
+* What happens to a variable when it gets reassigned?
+* How do you know the type of a variable?
+* How do we read the errors?
+* How the notebook keep track of the variables in cells?
 
 ## Objectives
-*
-*
+* Illustrate the concept of variable with labels and boxes.
+* Recognise and test the different variables types.
+* Predict the behaviour of variables through different cells.
 
 # Lession 3:
 
