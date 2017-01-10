@@ -11,15 +11,17 @@
 * Use a notebook either by clicking or keyboard shortcuts.
 * Generate different formatted text and code blocks.
 
-# Lesson 2:
+# Lesson 2: Example data analysis
 
 ## Questions
-*
-*
+* Why write software to manage your data and plots?
+* Why do we need to import libraries?
+* How do we write comments?
+* Why are functions useful?
+* What allows looping?
 
 ## Objectives
-*
-*
+* Identifying the elements of a program
 
 # Lesson 3:
 
