@@ -129,6 +129,6 @@
 * Understand that data sharing is done by changing its permissions, and a group (often a Research Data group if one exists for the project) can be used.
 * Understand that quotas are based on file ownership, not where the files reside. 
 * Know where to find help and how much you need to tell us so we can help you.
-* Know that the Research Programming Hub exists (and that it complements not replaces direct tickets to us).
+* Know that the Research Programming Hub exists and has a Slack channel which complements but does not replace direct tickets to us.
 * Know the Technical Socials exist.
 * Know that regular drop in sessions are held. (Assuming they are by the time this goes live).
