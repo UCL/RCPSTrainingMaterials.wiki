@@ -119,6 +119,7 @@
 * If you have a problem, who should you contact?
 * Where can you find FAQs?
 * If your job is not working, what information should you ideally be able to give us?
+* What community resources are available for you to discuss programming or other problems?
 
 ## Objectives
 * Understand Legion's usage policies.
@@ -128,3 +129,6 @@
 * Understand that data sharing is done by changing its permissions, and a group (often a Research Data group if one exists for the project) can be used.
 * Understand that quotas are based on file ownership, not where the files reside. 
 * Know where to find help and how much you need to tell us so we can help you.
+* Know that the Research Programming Hub exists (and that it complements not replaces direct tickets to us).
+* Know the Technical Socials exist.
+* Know that regular drop in sessions are held. (Assuming they are by the time this goes live).
