@@ -110,7 +110,7 @@
 # Lession 6: Policies and further resources
 
 ## Questions
-* How could you lose your Legion account?
+* In what circumstances might we remove a user's access to Legion?
 * What data may and may not be stored on Legion?
 * When can you use Research Data to back up your data?
 * If you need more resources than are available by default, what can you do?
