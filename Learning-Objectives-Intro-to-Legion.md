@@ -122,7 +122,7 @@
 ## Objectives
 * Understand that data you have responsibilities for under the Data Protection Act may not be stored on Legion.
 * Read Research Data T&C and see if it is useful for you.
-* Know that the CRAG will discuss additional resource requests and that ones for resources other than Scratch space must be well-justified and have defined limits.
+* Know that the CRAG will discuss additional resource requests and that ones for resources such as wallclock time or priority access must be well-justified and have defined limits.
 * Understand that data sharing is done by changing its permissions, and a group (often a Research Data group if one exists for the project) can be used.
 * Understand that quotas are based on file ownership, not where the files reside. 
 * Know where to find help and how much you need to tell us so we can help you.
