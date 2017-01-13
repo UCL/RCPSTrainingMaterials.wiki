@@ -106,3 +106,23 @@
 * Submit a given faulty jobscript and use `qexplain` to find out what was wrong. 
 * Use `qdel` to delete a job.
 * Use `jobhist` after a job has ended.
+
+# Lession 6: Policies and further resources
+
+## Questions
+* What data may and may not be stored on Legion?
+* When can you use Research Data to back up your data?
+* If you need more resources than are available by default, what can you do?
+* If you need to share data on Legion between a group of researchers, how would you go about this?
+* If you have shared data stored in someone else's directory, whose quota does this affect?
+* If you have a problem, who should you contact?
+* Where can you find FAQs?
+* If your job is not working, what information should you ideally be able to give us?
+
+## Objectives
+* Understand that data you have responsibilities for under the Data Protection Act may not be stored on Legion.
+* Read Research Data T&C and see if it is useful for you.
+* Know that the CRAG will discuss additional resource requests and that ones for resources other than Scratch space must be well-justified and have defined limits.
+* Understand that data sharing is done by changing its permissions, and a group (often a Research Data group if one exists for the project) can be used.
+* Understand that quotas are based on file ownership, not where the files reside. 
+* Know where to find help and how much you need to tell us so we can help you.
