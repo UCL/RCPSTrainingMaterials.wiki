@@ -110,6 +110,7 @@
 # Lession 6: Policies and further resources
 
 ## Questions
+* How could you lose your Legion account?
 * What data may and may not be stored on Legion?
 * When can you use Research Data to back up your data?
 * If you need more resources than are available by default, what can you do?
@@ -120,6 +121,7 @@
 * If your job is not working, what information should you ideally be able to give us?
 
 ## Objectives
+* Understand Legion's usage policies.
 * Understand that data you have responsibilities for under the Data Protection Act may not be stored on Legion.
 * Read Research Data T&C and see if it is useful for you.
 * Know that the CRAG will discuss additional resource requests and that ones for resources such as wallclock time or priority access must be well-justified and have defined limits.
