@@ -55,8 +55,6 @@
 * Explain the performance differences.
 * Explain why you would want to write to `$TMPDIR`.
 
-_Note: need some data management in practice once we are submitting jobscripts - rearrange $TMPDIR section to there?_
-
 # Lesson 4: Using software on Legion
 
 ## Questions
@@ -83,6 +81,8 @@ _Note: need some data management in practice once we are submitting jobscripts -
 * What happens if you don't request a resource explicitly?
 * What is wallclock time? What happens if your job runs out?
 * Why must your job have a working directory in Scratch?
+* When can your job have two things you could refer to as "working directory" and how would you disambiguate between them? (Hint: `cd $TMPDIR`)
+* What are two ways to copy your data back from `$TMPDIR` and how do they differ?
 * How much memory is a job requesting 12 cores and `mem=1G` actually asking for?
 * How do you request a job that needs an MPI environment?
 * What are some different types of node that Legion contains?
@@ -98,6 +98,8 @@ _Note: need some data management in practice once we are submitting jobscripts -
 * Write and submit a simple jobscript that leaves some resources as default values.
 * Use `qstat` after submitting a job and `qstat -j` to see what resources you ended up requesting.
 * Write and submit a jobscript that specifies all resources appropriately.
+* Write and submit a jobscript that writes to `$TMPDIR` and copies data back. Understand that SGE's working directory and the working directory for the program you are running inside the script can be different.
+* Explain that `#Local2Scratch` happens outside wallclock time, while other copying methods (with or without tar) happen inside it but can be fully customised.
 * Explain the differences in hardware/intended use for some of Legion's nodes.
 * Explain why you might want to run on a specific node, and why this is usually unnecessary.
 * Explain what common `qstat` statuses mean.
