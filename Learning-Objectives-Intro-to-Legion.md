@@ -34,7 +34,7 @@
 * Log in to a specific node.
 * Reattach a screen or tmux session?
 
-# Lession 3: Data management on Legion
+# Lession 4: Data management on Legion
 
 ## Questions
 * How would you create a file and a directory tree on a Unix system?
@@ -55,7 +55,7 @@
 * Explain the performance differences.
 * Explain why you would want to write to `$TMPDIR`.
 
-# Lesson 4: Using software on Legion
+# Lesson 5: Using software on Legion
 
 ## Questions
 * How are software packages managed on Legion?
@@ -72,7 +72,7 @@
 * Put a module load command in your `.bashrc` and start a new shell.
 * Start an X11 server on your local machine and run `nedit` on Legion.
 
-# Lesson 5: Jobs on Legion
+# Lesson 6: Jobs on Legion
 
 ## Questions
 * Why do we have a scheduler and separate compute nodes?
@@ -107,7 +107,7 @@
 * Use `qdel` to delete a job.
 * Use `jobhist` after a job has ended.
 
-# Lession 6: Policies and further resources
+# Lession 7: Policies and further resources
 
 ## Questions
 * In what circumstances might we remove a user's access to Legion?
