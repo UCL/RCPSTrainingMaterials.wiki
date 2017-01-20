@@ -42,3 +42,15 @@ and [be accessible](https://www.jisc.ac.uk/guides/meeting-the-requirements-of-le
 
 
 _We will need to be compatible with the [eLearning Baseline](https://wiki.ucl.ac.uk/display/UCLELearning/UCL+E-Learning+Baseline:+enhancing+e-learning+provision)_
+
+# Comments
+## David
+### ExeLearning
+ - How do I get a ✅ when I progress in the course? I've got the first one with a check mark only in the Introduction, but not in the following sections.
+ - No developed since 2011, and the last development was to do with changing copyright date or enable it to firefox 4 (we are in Firefox 40).
+ - Dependencies or requirements not listed, link to building documentation broken. 
+ - Uses python2.6 together with Have few hardcoded paths.
+ - I've been able to built it and then I need to install a [Firefox addon](https://addons.mozilla.org/en-GB/firefox/addon/remote-xul-manager/) otherwise fail with XUL error. Need to add a new Remote XUL manager as: `http://127.0.0.1:port`. Notice this need to be done in the new profile that `exe` opens.
+ - I've not been able to see the menu under file/tools/Styles/help
+ - I give up... I cannot click the save button (after > 2h). So I cannot check how the output file looks, and therefore how easy is then to edit it or version control it.
+ 
