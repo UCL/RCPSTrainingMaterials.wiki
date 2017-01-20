@@ -53,7 +53,18 @@ _We will need to be compatible with the [eLearning Baseline](https://wiki.ucl.ac
  - I've been able to built it and then I need to install a [Firefox addon](https://addons.mozilla.org/en-GB/firefox/addon/remote-xul-manager/) otherwise fail with XUL error. Need to add a new Remote XUL manager as: `http://127.0.0.1:port`. Notice this need to be done in the new profile that `exe` opens.
  - I've not been able to see the menu under file/tools/Styles/help
  - I give up... I cannot click the save button (after > 2h). So I cannot check how the output file looks, and therefore how easy is then to edit it or version control it.
+
 ### CourseLab
- - Using it I don't get a feedback of which answer I got wrong in the drag and drop, or others.
- - I cannot sort the movies in the first slide.
- - Requires Windows and MS Explorer, I haven't been able to check it yet. Probably with a vm I could. But this is already a big dependency and problem.
+ - Using it I don't get a feedback of which answer I got wrong in the drag and drop, or others. Also I cannot sort the movies in the first slide.
+ - Requires Windows and MS Explorer, I haven't been able to try it yet. Probably with a VM I could. But this is already a big dependency and limitation to me.
+
+### Morea framework
+ - Based in Jekyll and easier to deploy. As static site it also doesn't depend of github.
+ - Notebooks [can be converted to markdown](http://briancaffey.github.io/2016/03/14/ipynb-with-jekyll.html) and inserted in Jekyll.
+
+### Jupyter notebooks
+ - There are a couple of tools useful for what's wanted to do here:
+   - Self-assessment can be inserted in the notebooks using [nbautoeval](https://github.com/parmentelat/nbautoeval). This has been used in already in [3 MOOCS on the edX platform](https://groups.google.com/d/topic/jupyter-education/1HaINUkVj_c/discussion) - Check their binder examples.
+   - Grading using [nbgrader](https://github.com/jupyter/nbgrader)
+   - Visualisation of code using [nbtutor](https://github.com/lgpage/nbtutor)
+ - We would need to find whether they could run, on cobratron, binder, sagecloud,...
