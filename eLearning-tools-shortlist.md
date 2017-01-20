@@ -53,4 +53,5 @@ _We will need to be compatible with the [eLearning Baseline](https://wiki.ucl.ac
  - I've been able to built it and then I need to install a [Firefox addon](https://addons.mozilla.org/en-GB/firefox/addon/remote-xul-manager/) otherwise fail with XUL error. Need to add a new Remote XUL manager as: `http://127.0.0.1:port`. Notice this need to be done in the new profile that `exe` opens.
  - I've not been able to see the menu under file/tools/Styles/help
  - I give up... I cannot click the save button (after > 2h). So I cannot check how the output file looks, and therefore how easy is then to edit it or version control it.
- 
+### CourseLab
+ - Requires Windows and MS Explorer, I haven't been able to check it yet. Probably with a vm I could. But this is already a big dependency and problem.
