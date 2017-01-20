@@ -4,8 +4,8 @@ The materials put together will be hosted on the RITs web site and linked throug
 Moodle will have an assessed quiz for each course, the passing of which will make a cert/badge available, 
 or can link open badges to completion of the materials.
 
-I have been expermenting and adding some things to [Moodle](https://moodle.ucl.ac.uk/course/view.php?id=40743)
-The exeLearning content has not yet been added, currently sitting on my home machine.
+I have been expermenting and adding some things to [Moodle](https://moodle.ucl.ac.uk/course/view.php?id=40743).
+~~The exeLearning content has not yet been added, currently sitting on my home machine.~~
 
 I strongly suggest you download and have a play with these tools. We are aiming to have the HLD completed by the end of January.
 Listed below in my order of preference
