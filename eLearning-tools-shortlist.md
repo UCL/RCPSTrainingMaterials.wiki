@@ -54,4 +54,6 @@ _We will need to be compatible with the [eLearning Baseline](https://wiki.ucl.ac
  - I've not been able to see the menu under file/tools/Styles/help
  - I give up... I cannot click the save button (after > 2h). So I cannot check how the output file looks, and therefore how easy is then to edit it or version control it.
 ### CourseLab
+ - Using it I don't get a feedback of which answer I got wrong in the drag and drop, or others.
+ - I cannot sort the movies in the first slide.
  - Requires Windows and MS Explorer, I haven't been able to check it yet. Probably with a vm I could. But this is already a big dependency and problem.
