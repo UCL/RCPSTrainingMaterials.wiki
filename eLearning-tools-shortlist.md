@@ -54,13 +54,18 @@ _We will need to be compatible with the [eLearning Baseline](https://wiki.ucl.ac
  - I've not been able to see the menu under file/tools/Styles/help
  - I give up... I cannot click the save button (after > 2h). So I cannot check how the output file looks, and therefore how easy is then to edit it or version control it.
 
+Note from Samantha: There is a newer version available at: http://exelearning.net
+
+
 ### CourseLab
- - Using it I don't get a feedback of which answer I got wrong in the drag and drop, or others. Also I cannot sort the movies in the first slide.
+ - Using it I don't get a feedback of which answer I got wrong in the drag and drop, or others. Also I cannot sort the movies in the first slide. - this was my fault, I hadn't quite set it up properly, was just to give you an idea of look and feel.
  - Requires Windows and MS Explorer, I haven't been able to try it yet. Probably with a VM I could. But this is already a big dependency and limitation to me.
 
 ### Morea framework
  - Based in Jekyll and easier to deploy. As static site it also doesn't depend of github.
  - Notebooks [can be converted to markdown](http://briancaffey.github.io/2016/03/14/ipynb-with-jekyll.html) and inserted in Jekyll.
+
+David -  this is true but would require use of additional tools to create interactive activities. Not as nicely structured as the exeLearning materials.
 
 ### Jupyter notebooks
  - There are a couple of tools useful for what's wanted to do here:
@@ -68,3 +73,5 @@ _We will need to be compatible with the [eLearning Baseline](https://wiki.ucl.ac
    - Grading using [nbgrader](https://github.com/jupyter/nbgrader)
    - Visualisation of code using [nbtutor](https://github.com/lgpage/nbtutor)
  - We would need to find whether they could run, on cobratron, binder, sagecloud,...
+
+The intention has always been to continue to use the Jupyter notebooks, my thought was to link out to them from the main course. Quickish question - are they compatible with screen readers?
