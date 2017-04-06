@@ -1,3 +1,5 @@
+# Introduction to Research Programming (with Python)
+
 # Lesson 1: Introduction
 
 ## Questions
@@ -45,8 +47,8 @@
 * How can you get help on functions?
 
 ## Objectives
-* Map methods and functions.
-* Use `help` to read the documentation of functions.
+* Recognise methods and functions.
+* Use `help` and `?` to read the documentation of functions.
 
 # Lesson 5: Types
 
@@ -142,11 +144,13 @@
 ## Questions
 * How do we create a function?
 * What type of arguments can have?
+* How can I provide help?
 
 ## Objectives
 * Infer the output of a simple function.
 * Detect possible side effects.
 * Construct a function.
+* Write docstrings.
 
 # Lesson 13: Using libraries 
 
@@ -161,25 +165,38 @@
 # Lesson 14: Working with files
 
 ## Questions
-*
+* How can I read data stored in files?
+* Why should we plan for different operative systems?
+* What do we need to keep in mind when reading strings?
+* How does working with files change when they are stored remotely (Internet)?
+* Which format accommodate better our data?
 
 ## Objectives
-*
-
+* Implement a reader with and without a context manager.
+* Familiarise with the `os` module and generate readers that can work at different computers.
+* Identify different type of strings python can handle.
+* Recall the modules needed.
+* Understand different properties for different file formats.
 
 # Lesson 15: Plotting
 
 ## Questions
-*
+* How do I represent data visually?
+* How can I show more than one plot at once
 
 ## Objectives
-*
+* Carry out generation of simple plots.
+* Recognise what are figures and axes.
 
 
 # Lesson 16: Numerical Python
 
 ## Questions
-*
+* How do I operate and represent multi-dimensional arrays in python?
+* What is broadcasting?
+* How does numpy handles memory?
 
 ## Objectives
-*
+* Recognise differences between numpy's arrays and other data structures in python and the operations available.
+* Judge when and where `np.newaxis` is needed for operating matrices.
+* Distinguish between `copy` and `[:]` views of an array.
