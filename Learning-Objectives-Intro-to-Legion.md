@@ -32,7 +32,6 @@
 ## Objectives
 * Log in to Legion, either from UCL or from home.
 * Log in to a specific node.
-* Reattach a screen or tmux session?
 
 # Lession 4: Data management on Legion
 
@@ -131,4 +130,4 @@
 * Know where to find help and how much you need to tell us so we can help you.
 * Know that the Research Programming Hub exists and has a Slack channel which complements but does not replace direct tickets to us.
 * Know the Technical Socials exist.
-* Know that regular drop in sessions are held. (Assuming they are by the time this goes live).
+* Know that regular drop in sessions are held.
